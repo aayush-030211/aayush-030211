@@ -59,17 +59,17 @@ export async function renderHeaderCard(config, portrait, mode) {
   const height = 324;
   const nameGrid = buildNameGrid(config.displayName, 47, 11);
 
-  // Portrait 72x96 high-res micro-squares (3:4 full image inside 208x274 frame)
-  const pCols = portrait.cols || 72;
-  const pRows = portrait.rows || 96;
-  const pCell = 2.45;
-  const pGap = 0.3;
+  // Portrait 120x160 ultra-sharp micro-squares (3:4 full image inside 210x274 frame)
+  const pCols = portrait.cols || 120;
+  const pRows = portrait.rows || 160;
+  const pCell = 1.55;
+  const pGap = 0.14;
   const pStep = pCell + pGap;
-  const pX0 = 31;
-  const pY0 = 30;
+  const pX0 = 28.6;
+  const pY0 = 27.0;
   const pCenterX = (pX0 + (pCols * pStep) / 2).toFixed(1);
   const pCenterY = (pY0 + (pRows * pStep) / 2).toFixed(1);
-  const waveCount = 24;
+  const waveCount = 16;
   const maxRC = Math.max(1, (pCols - 1) + (pRows - 1));
 
   const waveCss = Array.from({ length: waveCount }, (_, i) => {
@@ -84,8 +84,8 @@ export async function renderHeaderCard(config, portrait, mode) {
   for (const { r, c, darkIndex, lightIndex } of portrait.shades) {
     const shadeIdx = Math.min(p.portrait.length - 1, mode === 'dark' ? darkIndex : lightIndex);
     const wave = Math.min(waveCount - 1, Math.floor(((r + c) / maxRC) * waveCount));
-    const x = (pX0 + c * pStep).toFixed(2);
-    const y = (pY0 + r * pStep).toFixed(2);
+    const x = (pX0 + c * pStep).toFixed(1);
+    const y = (pY0 + r * pStep).toFixed(1);
     waveBuckets[wave][shadeIdx].push(`M${x} ${y}h${pCell}v${pCell}h-${pCell}z`);
   }
 
