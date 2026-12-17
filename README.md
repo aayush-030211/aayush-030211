@@ -37,7 +37,7 @@
   <a href="https://www.instagram.com/sktrr.skrrtt/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img src="profile/cards/link-1-dark.svg" alt="Instagram: @sktrr.skrrtt" width="23%"></picture></a>&nbsp;
   <a href="https://github.com/aayush-030211"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img src="profile/cards/link-2-dark.svg" alt="GitHub: @aayush-030211" width="23%"></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/ayush-pal-351261413/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img src="profile/cards/link-3-dark.svg" alt="LinkedIn: Ayush Pal" width="23%"></picture></a>&nbsp;
-  <a href="mailto:ayushpal0302@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img src="profile/cards/link-4-dark.svg" alt="Email: ayushpal0302@gmail.com" width="23%"></picture></a>
+  <a href="mailto:aayushpal798@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img src="profile/cards/link-4-dark.svg" alt="Email: aayushpal798@gmail.com" width="23%"></picture></a>
 </p>
 
 <p align="center">
