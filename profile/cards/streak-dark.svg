@@ -479,7 +479,7 @@
       <rect x="820" y="54" width="426" height="40" rx="8" fill="#13090B" stroke="#2A1114" stroke-width="1"/>
       <text x="834" y="71" class="mono box-title">Total Contributions</text>
       <text x="834" y="86" class="mono muted-sm">past 12 months</text>
-      <text x="1232" y="79" text-anchor="end" class="mono box-val">32</text>
+      <text x="1232" y="79" text-anchor="end" class="mono box-val">33</text>
     </g>
     <g class="fade" style="animation-delay: 0.36s;">
       <rect x="820" y="100" width="426" height="40" rx="8" fill="#13090B" stroke="#E51923" stroke-width="1.5"/>
