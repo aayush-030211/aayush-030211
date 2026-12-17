@@ -1,12 +1,12 @@
 import sharp from 'sharp';
 
-export async function samplePortraitGrid(imagePath, size = 88, shadeSteps = 10) {
+export async function samplePortraitGrid(imagePath, cols = 72, rows = 96, shadeSteps = 10) {
   const { data, info } = await sharp(imagePath)
     .median(3)
-    .resize(size * 3, size * 3, { fit: 'cover', position: 'centre' })
+    .resize(cols * 3, rows * 3, { fit: 'contain', background: { r: 128, g: 128, b: 128 } })
     .grayscale()
     .sharpen({ sigma: 1.15 })
-    .resize(size, size, { kernel: 'lanczos3' })
+    .resize(cols, rows, { kernel: 'lanczos3' })
     .raw()
     .toBuffer({ resolveWithObject: true });
 
@@ -22,13 +22,12 @@ export async function samplePortraitGrid(imagePath, size = 88, shadeSteps = 10) 
     for (let c = 0; c < info.width; c += 1) {
       const lum = pixels[r * info.width + c];
       const norm = Math.max(0, Math.min(1, (lum - pLow) / span));
-      // Lift shadow midtones (face inside viewfinder) while keeping highlights crisp
-      const lifted = Math.pow(norm, 0.72);
+      const lifted = Math.pow(norm, 0.76);
       const darkIndex = Math.min(maxIdx, Math.max(0, Math.round(lifted * maxIdx)));
       const lightIndex = maxIdx - darkIndex;
       shades.push({ r, c, darkIndex, lightIndex });
     }
   }
 
-  return { size, shades };
+  return { cols: info.width, rows: info.height, shades };
 }

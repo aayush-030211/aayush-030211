@@ -59,15 +59,18 @@ export async function renderHeaderCard(config, portrait, mode) {
   const height = 324;
   const nameGrid = buildNameGrid(config.displayName, 47, 11);
 
-  // Portrait 88x88 high-res micro-squares on left (263.7 x 263.7px inside 272x272 frame)
-  const gridSize = portrait.size || 88;
-  const pCell = 2.7;
+  // Portrait 72x96 high-res micro-squares (3:4 full image inside 208x274 frame)
+  const pCols = portrait.cols || 72;
+  const pRows = portrait.rows || 96;
+  const pCell = 2.45;
   const pGap = 0.3;
   const pStep = pCell + pGap;
-  const pX0 = 30;
+  const pX0 = 31;
   const pY0 = 30;
+  const pCenterX = (pX0 + (pCols * pStep) / 2).toFixed(1);
+  const pCenterY = (pY0 + (pRows * pStep) / 2).toFixed(1);
   const waveCount = 24;
-  const maxRC = Math.max(1, (gridSize - 1) * 2);
+  const maxRC = Math.max(1, (pCols - 1) + (pRows - 1));
 
   const waveCss = Array.from({ length: waveCount }, (_, i) => {
     const delay = (i * 0.05).toFixed(3);
@@ -94,16 +97,16 @@ export async function renderHeaderCard(config, portrait, mode) {
         )
         .filter(Boolean)
         .join('');
-      return `<g class="pop pw${wave}" style="transform-origin: 162px 162px;">${paths}</g>`;
+      return `<g class="pop pw${wave}" style="transform-origin: ${pCenterX}px ${pCenterY}px;">${paths}</g>`;
     })
     .join('\n    ');
 
-  // Stylized 7x9 wordmark grid on right (47 cols -> 889.5px wide, aligned flush to x=1224)
-  const nCell = 15.5;
-  const nGap = 3.5;
+  // Stylized 7x9 wordmark grid on right (47 cols -> 936.2px wide, x=278..1214.2)
+  const nCell = 16.2;
+  const nGap = 3.8;
   const nStep = nCell + nGap;
-  const nX0 = 334;
-  const nY0 = 26;
+  const nX0 = 278;
+  const nY0 = 24;
 
   const colCss = Array.from({ length: nameGrid.cols }, (_, c) => {
     const d = (c * 0.02).toFixed(3);
@@ -190,7 +193,7 @@ export async function renderHeaderCard(config, portrait, mode) {
   `;
 
   const body = `
-  <rect x="25" y="25" width="274" height="274" rx="10" fill="${p.surface}" stroke="${p.border}" stroke-width="1.5"/>
+  <rect x="25" y="25" width="210" height="274" rx="10" fill="${p.surface}" stroke="${p.border}" stroke-width="1.5"/>
   <g>
     ${portraitGroups}
   </g>
@@ -204,11 +207,11 @@ export async function renderHeaderCard(config, portrait, mode) {
     ${litCells.join('\n    ')}
   </g>
   <g class="fade">
-    <text x="334" y="264" class="mono role-txt">${esc(roleText)}</text>
-    <rect x="334" y="284" width="10" height="10" rx="2.5" fill="${p.bright}"/>
-    <text x="352" y="294" class="mono loc-txt">${esc(locationText)}  ·  @${esc(config.username)}</text>
-    <rect x="1010" y="277" width="214" height="24" rx="6" fill="${p.pillBg}" stroke="${p.border}" stroke-width="1"/>
-    <text x="1117" y="293" text-anchor="middle" class="mono pill-txt">${esc(tagText)}</text>
+    <text x="278" y="268" class="mono role-txt">${esc(roleText)}</text>
+    <rect x="278" y="286" width="10" height="10" rx="2.5" fill="${p.bright}"/>
+    <text x="296" y="296" class="mono loc-txt">${esc(locationText)}  ·  @${esc(config.username)}</text>
+    <rect x="1000" y="279" width="214" height="24" rx="6" fill="${p.pillBg}" stroke="${p.border}" stroke-width="1"/>
+    <text x="1107" y="295" text-anchor="middle" class="mono pill-txt">${esc(tagText)}</text>
   </g>`;
 
   return wrapCard({

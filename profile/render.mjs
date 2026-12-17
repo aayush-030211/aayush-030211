@@ -183,7 +183,7 @@ async function main() {
   const config = JSON.parse(await readFile(CONFIG_PATH, 'utf8'));
   const data = await loadGithubData();
   const avatarPath = path.join(ROOT, config.avatar);
-  const portrait = await samplePortraitGrid(avatarPath, 88, 10);
+  const portrait = await samplePortraitGrid(avatarPath, 72, 96, 10);
 
   await mkdir(CARDS_DIR, { recursive: true });
 
