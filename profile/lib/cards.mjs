@@ -1,5 +1,5 @@
 import { buildSubsetFontCss } from './font.mjs';
-import { renderIconSvg } from './icons.mjs';
+import { getBrandIconColor, renderIconSvg } from './icons.mjs';
 import {
   PALETTES,
   esc,
@@ -327,7 +327,7 @@ export async function renderStackCard(config, mode) {
       const label = item.name || '';
       fontText += label;
 
-      const iconColor = idx % 2 === 0 ? p.bright : p.accent;
+      const iconColor = getBrandIconColor(item.icon, mode, p.bright);
       const iconMarkup = renderIconSvg(item.icon, {
         x: x + (tileW - 26) / 2,
         y: y + 13,

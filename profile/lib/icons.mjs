@@ -33,6 +33,39 @@ const CUSTOM_ICONS = {
   }
 };
 
+function hexLuminance(hex) {
+  const clean = String(hex || '').replace('#', '');
+  if (clean.length !== 6) return 0.5;
+  const r = parseInt(clean.slice(0, 2), 16) / 255;
+  const g = parseInt(clean.slice(2, 4), 16) / 255;
+  const b = parseInt(clean.slice(4, 6), 16) / 255;
+  const lin = (c) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4));
+  return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+}
+
+function darkenHex(hex, factor = 0.78) {
+  const clean = String(hex || '').replace('#', '');
+  if (clean.length !== 6) return `#${clean}`;
+  const ch = (idx) => Math.max(0, Math.min(255, Math.round(parseInt(clean.slice(idx, idx + 2), 16) * factor)));
+  return '#' + [ch(0), ch(2), ch(4)].map((v) => v.toString(16).padStart(2, '0')).join('');
+}
+
+export function getBrandIconColor(iconKey, mode, fallbackColor) {
+  const siIcon = iconKey && si[iconKey];
+  if (!siIcon?.hex) return fallbackColor;
+
+  const hex = `#${siIcon.hex}`;
+  const lum = hexLuminance(hex);
+
+  if (mode === 'dark') {
+    // Flip near-black monochrome logos (Next.js, Three.js, Express, Socket.io) to crisp white
+    return lum < 0.06 ? '#FFF5F5' : hex;
+  }
+
+  // In light mode, gently deepen ultra-bright yellows/cyans (JS, React) so they stay crisp on cream
+  return lum > 0.62 ? darkenHex(hex, 0.76) : hex;
+}
+
 export function renderIconSvg(iconKey, { x = 0, y = 0, size = 24, color = '#FF5A5E' } = {}) {
   const siIcon = iconKey && si[iconKey];
   const scale = size / 24;
