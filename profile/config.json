@@ -1,0 +1,105 @@
+{
+  "username": "aayush-030211",
+  "displayName": "AYUSH",
+  "role": "Building custom OS interfaces, Android apps & creative web tools",
+  "location": "India",
+  "avatar": "profile/avatar.jpg",
+  "theme": "red",
+  "about": [
+    {
+      "message": "shipping Whatsapp_Manager, an offline-first Android companion",
+      "date": "today",
+      "head": true
+    },
+    {
+      "message": "building temple.os, a modular 3D synthwave web desktop OS",
+      "date": "this week"
+    },
+    {
+      "message": "built Scribble App & Symbology interactive canvas engines",
+      "date": "last month"
+    },
+    {
+      "message": "init: learning programming & building my own projects",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    { "name": "Kotlin", "icon": "siKotlin" },
+    { "name": "Android", "icon": "siAndroid" },
+    { "name": "Compose", "icon": "siJetpackcompose" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Three.js", "icon": "siThreedotjs" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
+    { "name": "Express", "icon": "siExpress" },
+    { "name": "Socket.io", "icon": "siSocketdotio" },
+    { "name": "Framer", "icon": "siFramer" },
+    { "name": "HTML5", "icon": "siHtml5" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Git", "icon": "siGit" }
+  ],
+  "projects": [
+    {
+      "name": "Whatsapp_Manager",
+      "url": "https://github.com/aayush-030211/Whatsapp_Manager",
+      "description": "Offline-first Android companion for WhatsApp media sorting, spam triage, and encrypted backups.",
+      "language": "Kotlin",
+      "tags": ["Android", "Compose", "SQLCipher"]
+    },
+    {
+      "name": "temple.os",
+      "url": "https://github.com/aayush-030211/temple.os",
+      "description": "Modular synthwave web desktop OS with a 3D visual backdrop, window manager, and integrated apps.",
+      "language": "JavaScript",
+      "tags": ["Next.js", "Three.js", "Zustand"]
+    },
+    {
+      "name": "Scribble App",
+      "url": "https://github.com/aayush-030211",
+      "description": "Real-time multiplayer drawing & guessing web app with synchronized vector canvas strokes.",
+      "language": "TypeScript",
+      "tags": ["React", "Socket.io", "Node.js"]
+    },
+    {
+      "name": "Symbology",
+      "url": "https://github.com/aayush-030211",
+      "description": "Interactive canvas engine turning portraits into glowing symbol matrices & runes.",
+      "language": "JavaScript",
+      "tags": ["Canvas", "Node.js", "Generative"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@sktrr.skrrtt",
+      "url": "https://www.instagram.com/sktrr.skrrtt/",
+      "icon": "siInstagram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "@aayush-030211",
+      "url": "https://github.com/aayush-030211",
+      "icon": "siGithub"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "Ayush Pal",
+      "url": "https://www.linkedin.com/in/ayush-pal-351261413/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "ayushpal0302@gmail.com",
+      "url": "mailto:ayushpal0302@gmail.com",
+      "icon": "siGmail"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "status": "Everything up-to-date"
+  }
+}
