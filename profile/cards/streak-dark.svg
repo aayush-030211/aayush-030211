@@ -460,6 +460,7 @@
     <rect class="pop sw23" x="762.0" y="56.0" width="11" height="11" rx="2.5" fill="#180B0D"/>
     <rect class="pop sw23" x="762.0" y="70.0" width="11" height="11" rx="2.5" fill="#180B0D"/>
     <rect class="pop sw23" x="762.0" y="84.0" width="11" height="11" rx="2.5" fill="#180B0D"/>
+    <rect class="pop sw23" x="762.0" y="98.0" width="11" height="11" rx="2.5" fill="#180B0D"/>
   </g>
   <g>
     <text x="34" y="186" class="mono muted-sm">Less</text>
