@@ -57,7 +57,7 @@
       <rect class="bar" style="animation-delay: 0.11s;" x="68.0" y="158.0" width="54" height="9" rx="2.5" fill="#8A0E17"/>
       <rect class="bar" style="animation-delay: 0.17s;" x="68.0" y="145.5" width="54" height="9" rx="2.5" fill="#D61520"/>
       <rect class="bar" style="animation-delay: 0.22s;" x="68.0" y="133.0" width="54" height="9" rx="2.5" fill="#FF3B47"/>
-      <text class="fade stat-num mono" style="animation-delay: 0.28s;" x="95.0" y="125.0" text-anchor="middle">37</text>
+      <text class="fade stat-num mono" style="animation-delay: 0.28s;" x="95.0" y="125.0" text-anchor="middle">49</text>
       <text class="mono stat-lbl" x="95.0" y="216" text-anchor="middle">Commits</text>
     </g>
     <g>

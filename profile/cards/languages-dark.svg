@@ -123,9 +123,9 @@
     <rect class="pop lw10" x="48" y="122" width="13" height="13" rx="3" fill="#FF3B47"/>
     <rect class="pop lw10" x="64" y="122" width="13" height="13" rx="3" fill="#FF3B47"/>
     <rect class="pop lw10" x="80" y="122" width="13" height="13" rx="3" fill="#FF3B47"/>
-    <rect class="pop lw11" x="96" y="122" width="13" height="13" rx="3" fill="#D61520"/>
-    <rect class="pop lw11" x="112" y="122" width="13" height="13" rx="3" fill="#D61520"/>
-    <rect class="pop lw11" x="128" y="122" width="13" height="13" rx="3" fill="#D61520"/>
+    <rect class="pop lw11" x="96" y="122" width="13" height="13" rx="3" fill="#FF3B47"/>
+    <rect class="pop lw11" x="112" y="122" width="13" height="13" rx="3" fill="#FF3B47"/>
+    <rect class="pop lw11" x="128" y="122" width="13" height="13" rx="3" fill="#FF3B47"/>
     <rect class="pop lw11" x="144" y="122" width="13" height="13" rx="3" fill="#D61520"/>
     <rect class="pop lw12" x="160" y="122" width="13" height="13" rx="3" fill="#D61520"/>
     <rect class="pop lw12" x="176" y="122" width="13" height="13" rx="3" fill="#D61520"/>
@@ -148,8 +148,8 @@
     <rect class="pop lw16" x="128" y="154" width="13" height="13" rx="3" fill="#D61520"/>
     <rect class="pop lw16" x="144" y="154" width="13" height="13" rx="3" fill="#D61520"/>
     <rect class="pop lw17" x="160" y="154" width="13" height="13" rx="3" fill="#D61520"/>
-    <rect class="pop lw17" x="176" y="154" width="13" height="13" rx="3" fill="#FF7A82"/>
-    <rect class="pop lw17" x="32" y="170" width="13" height="13" rx="3" fill="#FF7A82"/>
+    <rect class="pop lw17" x="176" y="154" width="13" height="13" rx="3" fill="#D61520"/>
+    <rect class="pop lw17" x="32" y="170" width="13" height="13" rx="3" fill="#D61520"/>
     <rect class="pop lw17" x="48" y="170" width="13" height="13" rx="3" fill="#FF7A82"/>
     <rect class="pop lw18" x="64" y="170" width="13" height="13" rx="3" fill="#FF7A82"/>
     <rect class="pop lw18" x="80" y="170" width="13" height="13" rx="3" fill="#FF7A82"/>
@@ -172,29 +172,29 @@
     <rect class="pop lw22" x="32" y="202" width="13" height="13" rx="3" fill="#FF7A82"/>
     <rect class="pop lw22" x="48" y="202" width="13" height="13" rx="3" fill="#FF7A82"/>
     <rect class="pop lw23" x="64" y="202" width="13" height="13" rx="3" fill="#FF7A82"/>
-    <rect class="pop lw23" x="80" y="202" width="13" height="13" rx="3" fill="#8A0E17"/>
+    <rect class="pop lw23" x="80" y="202" width="13" height="13" rx="3" fill="#FF7A82"/>
     <rect class="pop lw23" x="96" y="202" width="13" height="13" rx="3" fill="#8A0E17"/>
     <rect class="pop lw23" x="112" y="202" width="13" height="13" rx="3" fill="#8A0E17"/>
     <rect class="pop lw24" x="128" y="202" width="13" height="13" rx="3" fill="#8A0E17"/>
     <rect class="pop lw24" x="144" y="202" width="13" height="13" rx="3" fill="#8A0E17"/>
-    <rect class="pop lw24" x="160" y="202" width="13" height="13" rx="3" fill="#4A0A10"/>
+    <rect class="pop lw24" x="160" y="202" width="13" height="13" rx="3" fill="#8A0E17"/>
     <rect class="pop lw24" x="176" y="202" width="13" height="13" rx="3" fill="#4A0A10"/>
   </g>
   <g>
     <g class="fade" style="animation-delay: 0.14s;">
       <rect x="234" y="63" width="12" height="12" rx="3" fill="#FF3B47"/>
       <text x="256" y="74" class="mono lang-name">Kotlin</text>
-      <text x="598" y="74" text-anchor="end" class="mono muted">44%</text>
+      <text x="598" y="74" text-anchor="end" class="mono muted">47%</text>
     </g>
     <g class="fade" style="animation-delay: 0.27s;">
       <rect x="234" y="93" width="12" height="12" rx="3" fill="#D61520"/>
       <text x="256" y="104" class="mono lang-name">JavaScript</text>
-      <text x="598" y="104" text-anchor="end" class="mono muted">25%</text>
+      <text x="598" y="104" text-anchor="end" class="mono muted">24%</text>
     </g>
     <g class="fade" style="animation-delay: 0.40s;">
       <rect x="234" y="123" width="12" height="12" rx="3" fill="#FF7A82"/>
       <text x="256" y="134" class="mono lang-name">TypeScript</text>
-      <text x="598" y="134" text-anchor="end" class="mono muted">24%</text>
+      <text x="598" y="134" text-anchor="end" class="mono muted">23%</text>
     </g>
     <g class="fade" style="animation-delay: 0.53s;">
       <rect x="234" y="153" width="12" height="12" rx="3" fill="#8A0E17"/>
@@ -204,7 +204,7 @@
     <g class="fade" style="animation-delay: 0.66s;">
       <rect x="234" y="183" width="12" height="12" rx="3" fill="#4A0A10"/>
       <text x="256" y="194" class="mono lang-name">Other</text>
-      <text x="598" y="194" text-anchor="end" class="mono muted">2%</text>
+      <text x="598" y="194" text-anchor="end" class="mono muted">1%</text>
     </g>
   </g>
 </svg>
